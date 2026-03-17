@@ -1,0 +1,10 @@
+<p>edit-user works!</p>
+<input type="text" [value]="id()" >
+<br><br>
+<input type="text" [value]="name()" (input)="this.name.set($event.target.value)">
+<br><br>
+<input type="text"  [value]="age()" (input)="this.age.set($event.target.value)" >
+<br><br>
+<input type="text" [value]="email()" (input)="this.email.set($event.target.value)">
+<br><br>
+<button (click)="savechanges()">save changes</button>

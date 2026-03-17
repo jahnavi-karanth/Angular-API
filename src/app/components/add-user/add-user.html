@@ -1,0 +1,24 @@
+<div class="form-container">
+    <div class="form-card">
+        <h1>Add New User</h1>
+
+        <div class="form-group">
+            <label>Name</label>
+            <input type="text" placeholder="Enter name" [formControl]="name">
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="text" placeholder="Enter email" [formControl]="email">
+        </div>
+
+        <div class="form-group">
+            <label>Age</label>
+            <input type="text" placeholder="Enter age" [formControl]="age">
+        </div>
+
+        <button class="btn primary" (click)="adduser()">
+            Add User
+        </button>
+    </div>
+</div>

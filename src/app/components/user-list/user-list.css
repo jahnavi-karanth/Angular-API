@@ -1,0 +1,95 @@
+/* Page Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Top Bar */
+.top-bar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+/* Container */
+.user-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+.user-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* User Info */
+.user-info h2 {
+    margin: 0 0 10px;
+    color: #2c3e50;
+}
+
+.user-info p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.user-id {
+    font-size: 12px;
+    color: #888;
+}
+
+/* Buttons */
+.btn {
+    border: none;
+    padding: 8px 14px;
+    margin-right: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+/* Button Styles */
+.primary {
+    background: #007bff;
+    color: white;
+}
+
+.secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.danger {
+    background: #dc3545;
+    color: white;
+}
+
+/* Hover Effects */
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* Action Buttons */
+.actions {
+    margin-top: 15px;
+}

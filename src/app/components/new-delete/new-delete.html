@@ -1,0 +1,25 @@
+<div class="delete-wrapper">
+    <div class="delete-card">
+        <h2>Delete User</h2>
+
+        <p class="subtext">
+            Enter the user ID to remove the account
+        </p>
+
+        <div class="input-group">
+            <input 
+                type="text" 
+                placeholder="User ID"
+                (input)="idd.set($any($event.target).value)"
+            >
+            <span class="line"></span>
+        </div>
+
+        <button 
+            class="delete-btn"
+            [disabled]="!idd()"
+            (click)="deleteUserbyid()">
+            Delete
+        </button>
+    </div>
+</div>

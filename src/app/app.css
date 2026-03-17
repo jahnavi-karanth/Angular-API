@@ -1,0 +1,63 @@
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1f2937;
+    padding: 12px 30px;
+    color: white;
+}
+
+/* Logo */
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin: 0;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #d1d5db;
+    font-size: 15px;
+    transition: 0.2s ease;
+}
+
+/* Hover + Active */
+.nav-links li a:hover {
+    color: white;
+}
+
+.active {
+    color: white;
+    border-bottom: 2px solid #3b82f6;
+}
+
+/* Button */
+.btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Danger Button */
+.danger {
+    background: #ef4444;
+    color: white !important;
+}
+
+.danger:hover {
+    background: #dc2626;
+}
+
+/* Page spacing */
+.page-content {
+    padding: 20px;
+}
